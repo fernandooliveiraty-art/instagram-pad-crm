@@ -1,7 +1,7 @@
 name: Publicar no Instagram
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '3-59/10 * * * *' # o GitHub pula vários horários; quanto mais tentativas, menor o atraso
   push: # mudar a agenda já confere se tem algo aprovado e na hora
     branches: [main]
     paths: ['agenda.json']
