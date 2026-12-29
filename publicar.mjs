@@ -72,13 +72,13 @@ async function main() {
     if (!id) {
       let pronto;
       try { pronto = await preparar(eu.user_id, p, legenda, `https://raw.githubusercontent.com/${REPO}/${SHA}/${arq}`); }
-      catch (e) { console.log(limpa(`Primeiro endereço falhou: ${e.message}. Tentando o segundo.`)); pronto = await preparar(eu.user_id, p, legenda, `https://cdn.jsdelivr.net/gh/${REPO}@${SHA}/${arq}`); }
+      catch (e) { console.log(limpa(`::warning::Primeiro endereço falhou: ${e.message}. Tentando o segundo.`)); pronto = await preparar(eu.user_id, p, legenda, `https://cdn.jsdelivr.net/gh/${REPO}@${SHA}/${arq}`); }
       id = (await chama('POST', `${eu.user_id}/media_publish`, { creation_id: pronto })).id;
     }
     p.publicado_em = jaTem?.timestamp || agora.toISOString(); p.post_id = id;
     writeFileSync('agenda.json', JSON.stringify(agenda, null, 2) + '\n');
-    console.log(`${jaTem ? 'Já estava publicado' : 'Publicado'}: ${p.video}`);
+    console.log(`::notice::${jaTem ? 'Já estava publicado' : 'Publicado'}: ${p.video}`);
   } else console.log('Nada para publicar agora.');
   if (perdidos.length) throw new Error(`passou mais de 12 horas da data e não publiquei: ${perdidos.map((x) => x.video).join(', ')}. Mude a data na agenda.`);
 }
-main().catch((e) => { console.error(limpa('ERRO: ' + e.message)); process.exitCode = 1; });
+main().catch((e) => { console.log(limpa('::error::' + e.message)); process.exitCode = 1; });
