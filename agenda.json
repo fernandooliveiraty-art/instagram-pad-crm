@@ -52,5 +52,47 @@
     "quando": "2027-01-11T19:00:00-03:00",
     "capa_ms": 1500,
     "aprovado": false
+  },
+  {
+    "video": "08-o-que-e-pad",
+    "quando": "2026-12-29T18:39:31-03:00",
+    "capa_ms": 5750,
+    "aprovado": true
+  },
+  {
+    "video": "09-pediu-o-pix",
+    "quando": "2026-12-30T12:00:00-03:00",
+    "capa_ms": 2100,
+    "aprovado": true
+  },
+  {
+    "video": "10-quanto-tem-na-rua",
+    "quando": "2026-12-31T12:00:00-03:00",
+    "capa_ms": 1600,
+    "aprovado": true
+  },
+  {
+    "video": "11-dono-ou-lembrete",
+    "quando": "2027-01-01T19:00:00-03:00",
+    "capa_ms": 1900,
+    "aprovado": true
+  },
+  {
+    "video": "12-pad-nao-e-na-porta",
+    "quando": "2027-01-02T12:00:00-03:00",
+    "capa_ms": 2700,
+    "aprovado": true
+  },
+  {
+    "video": "13-ja-paguei",
+    "quando": "2027-01-03T19:00:00-03:00",
+    "capa_ms": 1600,
+    "aprovado": true
+  },
+  {
+    "video": "14-institucional",
+    "quando": "2027-01-04T19:00:00-03:00",
+    "capa_ms": 1600,
+    "aprovado": true
   }
 ]

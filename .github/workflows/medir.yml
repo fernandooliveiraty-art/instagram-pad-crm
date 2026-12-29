@@ -1,0 +1,30 @@
+name: Medir resultados
+on:
+  schedule:
+    - cron: '23 12,23 * * *' # 9h23 e 20h23 de Brasília
+  push:
+    branches: [main]
+    paths: ['medir.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: medir
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node medir.mjs
+      - run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add metricas.json
+          git commit -m "Resultados medidos" || exit 0
+          git pull --rebase origin main
+          git push
