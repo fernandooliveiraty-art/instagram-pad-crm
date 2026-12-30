@@ -13,5 +13,29 @@
     "comentarios": 4
    }
   ]
+ },
+ {
+  "medido_em": "2026-12-30T03:35:16.625Z",
+  "seguidores": 18,
+  "posts": [
+   {
+    "id": "17922727275492360",
+    "titulo": "O cliente recebe hoje e só paga depois. Isso é Pay After Delivery, ou ",
+    "em": "2026-12-29T21:41:49+0000",
+    "link": "https://www.instagram.com/reel/DhjEQKeBsoC/",
+    "views": null,
+    "curtidas": 6,
+    "comentarios": 2
+   },
+   {
+    "id": "18127756187068948",
+    "titulo": "Você entregou o produto. Sabe dizer, agora, quem ainda não pagou?",
+    "em": "2026-12-29T13:42:31+0000",
+    "link": "https://www.instagram.com/reel/DhiNXfzgkm1/",
+    "views": null,
+    "curtidas": 8,
+    "comentarios": 6
+   }
+  ]
  }
 ]
