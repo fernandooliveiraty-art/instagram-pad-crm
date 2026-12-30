@@ -37,5 +37,38 @@
     "comentarios": 6
    }
   ]
+ },
+ {
+  "medido_em": "2026-12-30T19:46:11.215Z",
+  "seguidores": 19,
+  "posts": [
+   {
+    "id": "18125486953950284",
+    "titulo": "A cliente pediu o Pix. Ninguém mandou.",
+    "em": "2026-12-30T14:31:07+0000",
+    "link": "https://www.instagram.com/reel/Dhk3ubNNUEB/",
+    "views": null,
+    "curtidas": 3,
+    "comentarios": 0
+   },
+   {
+    "id": "17922727275492360",
+    "titulo": "O cliente recebe hoje e só paga depois. Isso é Pay After Delivery, ou ",
+    "em": "2026-12-29T21:41:49+0000",
+    "link": "https://www.instagram.com/reel/DhjEQKeBsoC/",
+    "views": null,
+    "curtidas": 8,
+    "comentarios": 2
+   },
+   {
+    "id": "18127756187068948",
+    "titulo": "Você entregou o produto. Sabe dizer, agora, quem ainda não pagou?",
+    "em": "2026-12-29T13:42:31+0000",
+    "link": "https://www.instagram.com/reel/DhiNXfzgkm1/",
+    "views": null,
+    "curtidas": 8,
+    "comentarios": 6
+   }
+  ]
  }
 ]
