@@ -73,7 +73,7 @@
     "video": "10-quanto-tem-na-rua",
     "quando": "2026-12-31T12:00:00-03:00",
     "capa_ms": 1600,
-    "aprovado": true
+    "aprovado": true, "tentativa": 1
   },
   {
     "video": "11-dono-ou-lembrete",
