@@ -82,7 +82,10 @@
     "video": "11-dono-ou-lembrete",
     "quando": "2027-01-01T19:00:00-03:00",
     "capa_ms": 1900,
-    "aprovado": true, "tentativa": 1
+    "aprovado": true,
+    "tentativa": 1,
+    "publicado_em": "2027-01-01T23:07:35.700Z",
+    "post_id": "18108373706054454"
   },
   {
     "video": "12-pad-nao-e-na-porta",
